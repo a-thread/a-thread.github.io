@@ -4,37 +4,71 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Page not found · Purlieus LLC</title>
+    <meta name="description" content="This page doesn't exist." />
     <meta name="robots" content="noindex" />
+    <meta name="theme-color" content="#f5f3ee" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#181a1c" media="(prefers-color-scheme: dark)" />
+    <link rel="icon" type="image/png" sizes="64x64" href="/assets/img/favicon-64.png" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <link rel="preload" href="/assets/fonts/Fraunces_600SemiBold.ttf" as="font" type="font/ttf" crossorigin />
+    <link rel="preload" href="/assets/fonts/Manrope_400Regular.ttf" as="font" type="font/ttf" crossorigin />
     <link rel="stylesheet" href="/styles.css" />
   </head>
   <body>
     <a class="skip-link" href="#main">Skip to content</a>
     <header class="site-header">
-      <a class="site-name" href="/">Purlieus LLC</a>
-      <nav class="site-nav" aria-label="Site">
-        <ul>
-          <li><a href="/tern/support/">Tern support</a></li>
-          <li><a href="/tern/privacy/">Privacy</a></li>
-        </ul>
-      </nav>
+      <div class="wrap site-header__inner">
+        <a class="brand" href="/" aria-label="Purlieus LLC, home">
+          <span class="brand__name">Purlieus</span><span class="brand__suffix">LLC</span>
+        </a>
+        <nav aria-label="Main">
+          <ul class="nav-links">
+            <li><a href="/#tern">Tern</a></li>
+            <li><a href="/tern/support/">Support</a></li>
+            <li><a href="/tern/privacy/">Privacy</a></li>
+            <li class="nav-links__cta">
+              <a class="btn btn-secondary btn-sm" href="mailto:admin@purlieus.dev">Contact</a>
+            </li>
+          </ul>
+        </nav>
+      </div>
     </header>
 
-    <main id="main">
+    <div class="doc-page">
+    <main id="main" class="doc">
+      <p class="eyebrow">Error 404</p>
       <h1>Page not found</h1>
-      <p class="lede">There's nothing at this address.</p>
-      <p>You might be looking for one of these:</p>
+      <p class="lede">There's nothing at this address. You might be looking for one of these:</p>
       <ul>
-        <li><a href="/">Purlieus home</a></li>
+        <li><a href="/">Purlieus LLC home</a></li>
         <li><a href="/tern/support/">Tern support</a></li>
         <li><a href="/tern/privacy/">Tern privacy policy</a></li>
         <li><a href="/tern/delete-account/">Delete your Tern account</a></li>
         <li><a href="/tern/delete-data/">Delete your Tern data</a></li>
       </ul>
     </main>
+    </div>
 
     <footer class="site-footer">
-      <p>Purlieus LLC, a Maine limited liability company</p>
-      <p><a href="mailto:admin@purlieus.dev">admin@purlieus.dev</a></p>
+      <div class="wrap site-footer__inner">
+        <div>
+          <p class="site-footer__name">Purlieus LLC</p>
+          <p>A Maine limited liability company</p>
+          <p><a href="mailto:admin@purlieus.dev">admin@purlieus.dev</a></p>
+        </div>
+        <nav aria-label="Footer">
+          <ul class="footer-links">
+            <li><a href="/#tern">Tern</a></li>
+            <li><a href="/tern/support/">Tern support</a></li>
+            <li><a href="/tern/privacy/">Privacy policy</a></li>
+            <li><a href="/tern/delete-account/">Delete your account</a></li>
+            <li><a href="/tern/delete-data/">Delete your data</a></li>
+          </ul>
+        </nav>
+      </div>
+      <div class="wrap site-footer__legal">
+        <p>&copy; 2026 Purlieus LLC. Tern is made by Purlieus LLC.</p>
+      </div>
     </footer>
   </body>
 </html>

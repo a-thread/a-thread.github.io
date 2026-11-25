@@ -4,55 +4,237 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Purlieus LLC</title>
-    <meta
-      name="description"
-      content="Purlieus LLC is a Maine company that makes Tern, a calm health tracker."
-    />
+    <meta name="description" content="Purlieus LLC is a Maine software company that makes Tern, a calm health tracker with no ads and nothing sold." />
+    <meta name="theme-color" content="#f5f3ee" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#181a1c" media="(prefers-color-scheme: dark)" />
+    <link rel="icon" type="image/png" sizes="64x64" href="/assets/img/favicon-64.png" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <link rel="preload" href="/assets/fonts/Fraunces_600SemiBold.ttf" as="font" type="font/ttf" crossorigin />
+    <link rel="preload" href="/assets/fonts/Manrope_400Regular.ttf" as="font" type="font/ttf" crossorigin />
     <link rel="stylesheet" href="/styles.css" />
   </head>
   <body>
     <a class="skip-link" href="#main">Skip to content</a>
     <header class="site-header">
-      <a class="site-name" href="/" aria-current="page">Purlieus LLC</a>
-      <nav class="site-nav" aria-label="Site">
-        <ul>
-          <li><a href="/tern/support/">Tern support</a></li>
-          <li><a href="/tern/privacy/">Privacy</a></li>
-        </ul>
-      </nav>
+      <div class="wrap site-header__inner">
+        <a class="brand" href="/" aria-label="Purlieus LLC, home">
+          <span class="brand__name">Purlieus</span><span class="brand__suffix">LLC</span>
+        </a>
+        <nav aria-label="Main">
+          <ul class="nav-links">
+            <li><a href="/#tern">Tern</a></li>
+            <li><a href="/tern/support/">Support</a></li>
+            <li><a href="/tern/privacy/">Privacy</a></li>
+            <li class="nav-links__cta">
+              <a class="btn btn-secondary btn-sm" href="mailto:admin@purlieus.dev">Contact</a>
+            </li>
+          </ul>
+        </nav>
+      </div>
     </header>
 
     <main id="main">
-      <h1>Purlieus LLC</h1>
-      <p class="lede">A Maine company that makes Tern.</p>
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="wrap hero__grid">
+          <div>
+            <p class="eyebrow">Software company &middot; Maine</p>
+            <h1 id="hero-title">Calm software, made with care in <span class="accent">Maine.</span></h1>
+            <p class="hero__lede">
+              Purlieus LLC makes Tern, a calm health tracker for steps, food and
+              weight. No ads, and nothing you log is sold.
+            </p>
+            <div class="hero__ctas">
+              <a class="btn btn-primary" href="#tern">Meet Tern</a>
+              <a class="btn btn-secondary" href="#contact">Get in touch</a>
+            </div>
+          </div>
+          <div class="phones">
+            <figure class="phone phone--side phone--left">
+              <img src="/assets/img/tern-journey.jpg" width="540" height="1200" alt="" loading="lazy" />
+            </figure>
+            <figure class="phone phone--center">
+              <img
+                src="/assets/img/tern-home.jpg"
+                width="540"
+                height="1200"
+                alt="Tern's Today screen: steps toward the daily goal, a week of rings, and a short list of what's left to log."
+              />
+            </figure>
+            <figure class="phone phone--side phone--right">
+              <img src="/assets/img/tern-trends.jpg" width="540" height="1200" alt="" loading="lazy" />
+            </figure>
+          </div>
+        </div>
+      </section>
 
-      <h2 id="tern">Tern</h2>
-      <p>
-        Tern is a calm health tracker for steps, food and weight. It has no ads,
-        and nothing you log is sold.
-      </p>
-      <ul class="store-links">
-        <!-- TODO(owner): replace with the App Store link once Tern is live, e.g.
-             <li><a href="https://apps.apple.com/app/idXXXXXXXXXX">Download on the App Store</a></li> -->
-        <li class="pending">App Store: coming soon</li>
-        <!-- TODO(owner): replace with the Google Play link once Tern is live, e.g.
-             <li><a href="https://play.google.com/store/apps/details?id=XXXX">Get it on Google Play</a></li> -->
-        <li class="pending">Google Play: coming soon</li>
-      </ul>
-      <ul>
-        <li><a href="/tern/support/">Support</a></li>
-        <li><a href="/tern/privacy/">Privacy policy</a></li>
-        <li><a href="/tern/delete-account/">Delete your account</a></li>
-        <li><a href="/tern/delete-data/">Delete your data</a></li>
-      </ul>
+      <section class="section section--surface" id="tern" aria-labelledby="tern-title">
+        <div class="wrap">
+          <div class="section-header">
+            <div class="product">
+              <img class="product__icon" src="/assets/img/tern-icon.png" width="72" height="72" alt="" />
+              <div>
+                <p class="eyebrow">Our app</p>
+                <h2 id="tern-title">Tern</h2>
+              </div>
+            </div>
+            <p>
+              A calm health tracker. Steps, food, weight, water, movement,
+              medication and mood, in one quiet place, with rewards for showing
+              up rather than for a number on the scale.
+            </p>
+            <ul class="stores" aria-label="Download Tern">
+              <!-- TODO(owner): when Tern is live on the App Store, replace this <li> with:
+              <li>
+                <a class="store" href="https://apps.apple.com/app/idXXXXXXXXXX">
+                  <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="2" width="12" height="20" rx="2.5"/><path d="M11 18h2"/></svg>
+                  <span class="store__text"><span class="store__small">Download on the</span><span class="store__big">App Store</span></span>
+                </a>
+              </li> -->
+              <li>
+                <span class="store store--pending">
+                  <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="2" width="12" height="20" rx="2.5"/><path d="M11 18h2"/></svg>
+                  <span class="store__text"><span class="store__small">Coming soon to the</span><span class="store__big">App Store</span></span>
+                </span>
+              </li>
+              <!-- TODO(owner): when Tern is live on Google Play, replace this <li> with:
+              <li>
+                <a class="store" href="https://play.google.com/store/apps/details?id=XXXX">
+                  <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3.5v17l13-8.5z"/></svg>
+                  <span class="store__text"><span class="store__small">Get it on</span><span class="store__big">Google Play</span></span>
+                </a>
+              </li> -->
+              <li>
+                <span class="store store--pending">
+                  <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3.5v17l13-8.5z"/></svg>
+                  <span class="store__text"><span class="store__small">Coming soon to</span><span class="store__big">Google Play</span></span>
+                </span>
+              </li>
+            </ul>
+          </div>
 
-      <h2 id="contact">Contact</h2>
-      <p><a href="mailto:admin@purlieus.dev">admin@purlieus.dev</a></p>
+          <ul class="cards">
+            <li class="card">
+              <div class="card__icon card__icon--glacier" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7 3v5c0 4.5-3 8.3-7 10-4-1.7-7-5.5-7-10V6z"/><path d="M9 12l2 2 4-4"/></svg>
+              </div>
+              <h3>No ads, nothing sold</h3>
+              <p>
+                Tern doesn't show ads, doesn't sell your data, and doesn't share
+                it with anyone for their own purposes.
+              </p>
+            </li>
+            <li class="card">
+              <div class="card__icon card__icon--water" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="2" width="12" height="20" rx="2.5"/><path d="M10 11V9a2 2 0 014 0v2"/><rect x="9" y="11" width="6" height="5" rx="1"/></svg>
+              </div>
+              <h3>Your data stays yours</h3>
+              <p>
+                Without an account, everything stays on your phone. With Tern
+                Plus, nothing syncs until you agree, and you can export or delete
+                it at any time.
+              </p>
+            </li>
+            <li class="card">
+              <div class="card__icon card__icon--aurora" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 17c3-1 5-4 7-8 1 3 3 5 6 5l5-1"/><circle cx="7" cy="20" r="0.6"/><circle cx="12" cy="20" r="0.6"/><circle cx="17" cy="20" r="0.6"/></svg>
+              </div>
+              <h3>Rewards for showing up</h3>
+              <p>
+                Waypoints come from logging, moving and resting, never from your
+                weight or calorie totals. Rest days count too.
+              </p>
+            </li>
+          </ul>
+
+          <ul class="link-row">
+            <li><a href="/tern/support/">Support</a></li>
+            <li><a href="/tern/privacy/">Privacy policy</a></li>
+            <li><a href="/tern/delete-account/">Delete your account</a></li>
+            <li><a href="/tern/delete-data/">Delete your data</a></li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="section" id="company" aria-labelledby="company-title">
+        <div class="wrap about">
+          <div>
+            <div class="section-header">
+              <p class="eyebrow">The company</p>
+              <h2 id="company-title">About Purlieus</h2>
+            </div>
+            <div class="definition">
+              <p>
+                <span class="definition__word">purlieus</span>
+                <span class="definition__pos">noun</span>
+              </p>
+              <p>The area around a place; its surroundings.</p>
+            </div>
+            <p>
+              Purlieus LLC is a small software company organized in Maine. It
+              makes Tern, and it is the company responsible for Tern's data
+              under its privacy policy.
+            </p>
+          </div>
+          <dl class="facts">
+            <div>
+              <dt>Legal name</dt>
+              <dd>Purlieus LLC</dd>
+            </div>
+            <div>
+              <dt>Entity</dt>
+              <dd>Limited liability company</dd>
+            </div>
+            <div>
+              <dt>State</dt>
+              <dd>Maine, United States</dd>
+            </div>
+            <div>
+              <dt>Products</dt>
+              <dd><a href="#tern">Tern</a></dd>
+            </div>
+            <div>
+              <dt>Contact</dt>
+              <dd><a href="mailto:admin@purlieus.dev">admin@purlieus.dev</a></dd>
+            </div>
+          </dl>
+        </div>
+      </section>
+
+      <section class="band" id="contact" aria-labelledby="contact-title">
+        <div class="wrap">
+          <p class="eyebrow">Contact</p>
+          <h2 id="contact-title">Questions, support or privacy requests</h2>
+          <p>Write to us and a person will answer.</p>
+          <a class="band__email" href="mailto:admin@purlieus.dev">admin@purlieus.dev</a>
+          <ul class="chips">
+            <li><a href="/tern/support/">Tern support</a></li>
+            <li><a href="/tern/privacy/">Privacy policy</a></li>
+            <li><a href="/tern/delete-account/">Delete your account</a></li>
+          </ul>
+        </div>
+      </section>
     </main>
 
     <footer class="site-footer">
-      <p>Purlieus LLC, a Maine limited liability company</p>
-      <p><a href="mailto:admin@purlieus.dev">admin@purlieus.dev</a></p>
+      <div class="wrap site-footer__inner">
+        <div>
+          <p class="site-footer__name">Purlieus LLC</p>
+          <p>A Maine limited liability company</p>
+          <p><a href="mailto:admin@purlieus.dev">admin@purlieus.dev</a></p>
+        </div>
+        <nav aria-label="Footer">
+          <ul class="footer-links">
+            <li><a href="/#tern">Tern</a></li>
+            <li><a href="/tern/support/">Tern support</a></li>
+            <li><a href="/tern/privacy/">Privacy policy</a></li>
+            <li><a href="/tern/delete-account/">Delete your account</a></li>
+            <li><a href="/tern/delete-data/">Delete your data</a></li>
+          </ul>
+        </nav>
+      </div>
+      <div class="wrap site-footer__legal">
+        <p>&copy; 2026 Purlieus LLC. Tern is made by Purlieus LLC.</p>
+      </div>
     </footer>
   </body>
 </html>

@@ -15,7 +15,27 @@ repository root as-is.
 | `tern/support/index.html`       | `https://purlieus.dev/tern/support/`   | Tern support (App Store Support URL)                          |
 | `404.html`                      | any unknown path                       | Not-found page (both hosts serve it automatically)            |
 | `styles.css`                    |                                        | Shared styles, light and dark (`prefers-color-scheme`)        |
+| `assets/fonts/`                 |                                        | Fraunces and Manrope, self-hosted (SIL Open Font License)     |
+| `assets/img/`                   |                                        | Tern icon, favicon and three app screenshots                  |
+| `apple-touch-icon.png`          |                                        | Home-screen icon for iPhone                                   |
 | `CNAME`                         |                                        | Custom domain for GitHub Pages (ignored by Cloudflare Pages)  |
+
+### Design
+
+The colours come from Tern's theme (`src/shared/theme/index.ts` in the Tern
+repo): paper `#f5f3ee` and ink `#26262b`, glacier, water and aurora for
+accents, and coral `#c23a19` for the one primary button per page only, as in
+the app. The layout follows the a-thread portfolio: a sticky blurred header,
+small uppercase eyebrow labels, a hero, cards, a dark contact band and a dark
+footer. Dark mode follows the visitor's system setting.
+
+Fonts are served from this site rather than Google Fonts, so loading a page
+sends nothing to a third party. The images were resized from Tern's
+`assets/icon.png` and `assets/store/*.png`; replace them when the store
+screenshots change.
+
+The header and footer are repeated in every page (there is no build step).
+When you change one, change it in all six HTML files.
 
 Pages link to each other and to `/styles.css` with root-relative paths
 (`/tern/privacy/`), so the site must be served from the root of a domain, not
