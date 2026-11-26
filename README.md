@@ -29,6 +29,8 @@ layout follows the a-thread portfolio: a sticky blurred header, small
 uppercase eyebrow labels, a hero and a dark footer. Dark mode follows the
 visitor's system setting.
 
+The company introduction at the top of the home page (what Purlieus makes,
+and *purlieus*: "a person's usual haunts") is the owner's own wording.
 Wording about Tern on the home page comes from the Tern repo's
 `docs/store-listing.md` (name, subtitle, promotional text and the "Your data
 is yours" bullets). Update it here when the listing changes.
