@@ -378,6 +378,13 @@ img {
 .btn:hover {
   text-decoration: none;
 }
+.btn-primary {
+  background: var(--coral);
+  color: var(--on-coral);
+}
+.btn-primary:hover {
+  opacity: 0.9;
+}
 .btn-secondary {
   background: transparent;
   color: var(--text);
@@ -476,70 +483,62 @@ img {
   border-bottom: 1px solid var(--border);
 }
 
-/* ---------- App card (one per product) ---------- */
+/* ---------- Product feature (home) and product hero (/tern/) ---------- */
 
-.app-card {
-  display: grid;
-  gap: 40px;
-  padding: 28px 22px;
-  background: var(--bg);
-  border: 1px solid var(--border);
-  border-radius: var(--radius-lg);
+.feature {
+  overflow: hidden;
 }
-@media (min-width: 720px) {
-  .app-card {
-    padding: 40px;
-  }
+.feature__grid {
+  display: grid;
+  gap: 48px;
+  align-items: center;
 }
 @media (min-width: 960px) {
-  .app-card {
-    grid-template-columns: minmax(0, 1fr) 240px;
+  .feature__grid {
+    grid-template-columns: minmax(0, 1fr) 460px;
     gap: 64px;
-    padding: 48px 56px;
-    align-items: start;
   }
 }
-.app-card__body > p {
-  margin: 0;
-  max-width: 36rem;
-  color: var(--text-muted);
-}
-.app-card__head {
+.feature__head {
   display: flex;
   align-items: center;
-  gap: 18px;
+  gap: 16px;
   margin-bottom: 20px;
 }
-.app-card h2 {
+.feature h1,
+.feature h2 {
   margin: 0;
   font-family: var(--font-display);
   font-weight: 600;
-  font-size: 2rem;
+  letter-spacing: -0.01em;
   line-height: 1.1;
 }
-.app-card__subtitle {
+.feature h2 {
+  font-size: clamp(2rem, 5vw, 2.6rem);
+}
+.feature h1 {
+  font-size: clamp(2.3rem, 6.4vw, 3.4rem);
+}
+.feature__subtitle {
   margin: 4px 0 0;
-  font-size: 0.92rem;
   font-weight: 600;
   color: var(--text-muted);
 }
-.app-card h3 {
-  margin: 40px 0 10px;
-  padding-top: 28px;
-  border-top: 1px solid var(--border);
-  font-size: 1.08rem;
-  font-weight: 700;
-}
-.app-card__list {
+.feature__lede {
+  max-width: 32rem;
   margin: 0;
-  padding-left: 1.25rem;
-  max-width: 36rem;
+  font-size: 1.08rem;
+  color: var(--text-muted);
 }
-.app-card__list li {
-  margin: 0.4rem 0;
+.feature__actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
+  margin-top: 28px;
 }
-.app-card__list li::marker {
-  color: var(--accent);
+.feature__actions .stores {
+  margin: 0;
 }
 
 .product__icon {
@@ -551,8 +550,24 @@ img {
   flex: none;
 }
 
+/* A fan of three phone screens; only the middle one on small screens. */
+.phones {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  margin: 0;
+  padding: 8px 0 12px;
+}
+.phones::before {
+  content: '';
+  position: absolute;
+  inset: 12% 6% 4%;
+  border-radius: 32px;
+  background: var(--glacier-tint);
+}
 .phone {
   position: relative;
+  width: 220px;
   margin: 0;
   border-radius: 26px;
   overflow: hidden;
@@ -566,17 +581,97 @@ img {
   aspect-ratio: 9 / 20;
   object-fit: cover;
 }
-.app-card__shot {
-  width: 220px;
-  justify-self: center;
+.phone--side {
+  display: none;
 }
-@media (min-width: 960px) {
-  .app-card__shot {
-    width: 240px;
+@media (min-width: 560px) {
+  .phone {
+    width: 210px;
+  }
+  .phone--side {
+    display: block;
+    width: 180px;
+    margin-top: 48px;
+  }
+  .phone--left {
+    margin-right: -56px;
+    transform: rotate(-5deg);
+  }
+  .phone--right {
+    margin-left: -56px;
+    transform: rotate(5deg);
+  }
+  .phone--center {
+    z-index: 1;
   }
 }
 
-.app-card__body > .note,
+/* ---------- Product page sections (/tern/) ---------- */
+
+.section-title {
+  margin: 0 0 28px;
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-size: clamp(1.6rem, 4vw, 2.1rem);
+  letter-spacing: -0.01em;
+}
+.features {
+  display: grid;
+  gap: 16px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+@media (min-width: 640px) {
+  .features {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+@media (min-width: 960px) {
+  .features {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 20px;
+  }
+}
+.features li {
+  padding: 22px 24px;
+  background: var(--bg);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+}
+.features h3 {
+  margin: 0 0 6px;
+  font-size: 1.02rem;
+  font-weight: 700;
+}
+.features p {
+  margin: 0;
+  font-size: 0.95rem;
+  color: var(--text-muted);
+}
+.optional {
+  margin-left: 6px;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+}
+
+.prose > * {
+  max-width: 42rem;
+}
+.prose ul:not([class]) {
+  margin: 0;
+  padding-left: 1.25rem;
+}
+.prose ul:not([class]) li {
+  margin: 0.45rem 0;
+}
+.prose ul:not([class]) li::marker {
+  color: var(--accent);
+}
+
 .note {
   margin: 28px 0 0;
   font-size: 0.88rem;

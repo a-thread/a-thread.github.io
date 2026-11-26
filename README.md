@@ -9,6 +9,7 @@ repository root as-is.
 | Path                            | URL                                    | What it is                                                    |
 | ------------------------------- | -------------------------------------- | ------------------------------------------------------------- |
 | `index.html`                    | `https://purlieus.dev/`                | Company home page: Tern, store links (placeholders), contact |
+| `tern/index.html`               | `https://purlieus.dev/tern/`           | Tern's page: features, data, store links (Marketing URL) |
 | `tern/privacy/index.html`       | `https://purlieus.dev/tern/privacy/`   | Tern privacy policy                                           |
 | `tern/delete-account/index.html`| `https://purlieus.dev/tern/delete-account/` | How to delete a Tern account (Google Play deletion URL) |
 | `tern/delete-data/index.html`   | `https://purlieus.dev/tern/delete-data/` | How to delete Tern data but keep the login                  |
@@ -30,7 +31,8 @@ uppercase eyebrow labels, a hero and a dark footer. Dark mode follows the
 visitor's system setting.
 
 The company introduction at the top of the home page (what Purlieus makes,
-and *purlieus*: "a person's usual haunts") is the owner's own wording.
+and *purlieus*: "a person's usual haunts") is the owner's own wording. The home page shows Tern as a short feature
+with an "Explore Tern" button to `/tern/`, which holds the rest.
 Wording about Tern on the home page comes from the Tern repo's
 `docs/store-listing.md` (name, subtitle, promotional text and the "Your data
 is yours" bullets). Update it here when the listing changes.
@@ -43,7 +45,7 @@ screenshots change.
 Pages have one of two headers: the Purlieus header (home, 404) or Tern's
 header (every page under `/tern/`), where Purlieus is a small parent link.
 Headers and the footer are repeated in every page (there is no build step).
-When you change one, change it in all six HTML files.
+When you change one, change it in all seven HTML files.
 
 Pages link to each other and to `/styles.css` with root-relative paths
 (`/tern/privacy/`), so the site must be served from the root of a domain, not
