@@ -24,10 +24,14 @@ repository root as-is.
 
 The colours come from Tern's theme (`src/shared/theme/index.ts` in the Tern
 repo): paper `#f5f3ee` and ink `#26262b`, glacier, water and aurora for
-accents, and coral `#c23a19` for the one primary button per page only, as in
-the app. The layout follows the a-thread portfolio: a sticky blurred header,
-small uppercase eyebrow labels, a hero, cards, a dark contact band and a dark
-footer. Dark mode follows the visitor's system setting.
+accents, and coral `#c23a19` kept for primary actions, as in the app. The
+layout follows the a-thread portfolio: a sticky blurred header, small
+uppercase eyebrow labels, a hero and a dark footer. Dark mode follows the
+visitor's system setting.
+
+Wording about Tern on the home page comes from the Tern repo's
+`docs/store-listing.md` (name, subtitle, promotional text and the "Your data
+is yours" bullets). Update it here when the listing changes.
 
 Fonts are served from this site rather than Google Fonts, so loading a page
 sends nothing to a third party. The images were resized from Tern's

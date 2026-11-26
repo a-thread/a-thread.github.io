@@ -339,13 +339,6 @@ img {
 .btn:hover {
   text-decoration: none;
 }
-.btn-primary {
-  background: var(--coral);
-  color: var(--on-coral);
-}
-.btn-primary:hover {
-  opacity: 0.9;
-}
 .btn-secondary {
   background: transparent;
   color: var(--text);
@@ -411,9 +404,6 @@ img {
   line-height: 1.08;
   margin: 0 0 22px;
 }
-.hero h1 .accent {
-  color: var(--glacier);
-}
 
 .hero__lede {
   max-width: 34rem;
@@ -427,12 +417,6 @@ img {
   }
 }
 
-.hero__ctas {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 12px;
-  margin-top: 32px;
-}
 
 /* A fan of three phone screens; only the middle one on small screens. */
 .phones {
@@ -507,23 +491,6 @@ img {
   border-bottom: 1px solid var(--border);
 }
 
-.section-header {
-  max-width: 40rem;
-  margin-bottom: 40px;
-}
-.section-header h2 {
-  margin: 0 0 12px;
-  font-family: var(--font-display);
-  font-weight: 600;
-  font-size: clamp(1.75rem, 4vw, 2.3rem);
-  letter-spacing: -0.01em;
-}
-.section-header p {
-  margin: 0;
-  color: var(--text-muted);
-  font-size: 1.05rem;
-}
-
 .product {
   display: flex;
   align-items: center;
@@ -539,10 +506,35 @@ img {
   flex: none;
 }
 .product .eyebrow {
-  margin-bottom: 4px;
-}
-.product h2 {
   margin: 0;
+}
+
+.narrow > * {
+  max-width: 44rem;
+}
+.section h2 {
+  margin: 0 0 16px;
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-size: clamp(1.6rem, 4vw, 2.1rem);
+  letter-spacing: -0.01em;
+}
+.section ul:not([class]) {
+  margin: 0;
+  padding-left: 1.25rem;
+}
+.section ul:not([class]) li {
+  margin: 0.5rem 0;
+}
+.section ul:not([class]) li::marker {
+  color: var(--accent);
+}
+.note {
+  margin: 32px 0 0;
+  padding-top: 20px;
+  border-top: 1px solid var(--border);
+  font-size: 0.9rem;
+  color: var(--text-muted);
 }
 
 /* Store buttons. Pending ones are plain text until the listings are live. */
@@ -594,62 +586,6 @@ img {
   border: 1.5px dashed var(--border);
 }
 
-.cards {
-  display: grid;
-  gap: 20px;
-  margin: 48px 0 0;
-  padding: 0;
-  list-style: none;
-}
-@media (min-width: 720px) {
-  .cards {
-    grid-template-columns: repeat(3, 1fr);
-    gap: 24px;
-  }
-}
-.card {
-  margin: 0;
-  padding: 28px;
-  background: var(--bg);
-  border: 1px solid var(--border);
-  border-radius: var(--radius-lg);
-}
-.card h3 {
-  margin: 0 0 8px;
-  font-size: 1.08rem;
-  font-weight: 700;
-}
-.card p {
-  margin: 0;
-  font-size: 0.97rem;
-  color: var(--text-muted);
-}
-.card__icon {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  width: 48px;
-  height: 48px;
-  margin-bottom: 18px;
-  border-radius: var(--radius-md);
-}
-.card__icon svg {
-  width: 24px;
-  height: 24px;
-}
-.card__icon--glacier {
-  background: var(--glacier-tint);
-  color: var(--glacier);
-}
-.card__icon--water {
-  background: var(--water-tint);
-  color: var(--water);
-}
-.card__icon--aurora {
-  background: var(--aurora-tint);
-  color: var(--aurora);
-}
-
 .link-row {
   display: flex;
   flex-wrap: wrap;
@@ -658,154 +594,6 @@ img {
   padding: 0;
   list-style: none;
   font-weight: 600;
-}
-
-/* About: a definition and a short facts table. */
-.about {
-  display: grid;
-  gap: 40px;
-}
-@media (min-width: 960px) {
-  .about {
-    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
-    gap: 72px;
-    align-items: start;
-  }
-}
-.about p {
-  margin: 0 0 16px;
-  color: var(--text-muted);
-}
-.definition {
-  margin: 0 0 24px;
-  padding: 20px 24px;
-  border-left: 3px solid var(--accent);
-  background: var(--surface);
-  border-radius: 0 var(--radius-md) var(--radius-md) 0;
-}
-.definition p {
-  margin: 0;
-  color: var(--text);
-}
-.definition__word {
-  font-family: var(--font-display);
-  font-weight: 600;
-  font-size: 1.25rem;
-}
-.definition__pos {
-  color: var(--text-muted);
-  font-style: italic;
-}
-
-.facts {
-  margin: 0;
-  background: var(--surface);
-  border: 1px solid var(--border);
-  border-radius: var(--radius-lg);
-  overflow: hidden;
-}
-.facts div {
-  display: grid;
-  grid-template-columns: 9rem minmax(0, 1fr);
-  gap: 16px;
-  padding: 16px 24px;
-  border-top: 1px solid var(--border);
-}
-.facts div:first-child {
-  border-top: 0;
-}
-@media (max-width: 479px) {
-  .facts div {
-    grid-template-columns: 1fr;
-    gap: 2px;
-  }
-}
-.facts dt {
-  font-size: 0.8rem;
-  font-weight: 700;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
-  color: var(--text-muted);
-  padding-top: 3px;
-}
-.facts dd {
-  margin: 0;
-  font-weight: 600;
-}
-
-/* ---------- Contact band ---------- */
-
-.band {
-  background: linear-gradient(135deg, var(--band-from) 0%, var(--band-mid) 60%, var(--band-to) 100%);
-  color: var(--band-text);
-  text-align: center;
-  padding: 72px 0;
-}
-@media (min-width: 960px) {
-  .band {
-    padding: 104px 0;
-  }
-}
-.band .eyebrow {
-  justify-content: center;
-  color: var(--band-accent);
-}
-.band h2 {
-  margin: 0 auto;
-  max-width: 34rem;
-  font-family: var(--font-display);
-  font-weight: 600;
-  font-size: clamp(1.75rem, 4vw, 2.3rem);
-  color: var(--band-text);
-}
-.band p {
-  margin: 14px auto 0;
-  max-width: 34rem;
-  color: var(--band-text-muted);
-}
-.band__email {
-  display: inline-block;
-  margin-top: 28px;
-  font-family: var(--font-display);
-  font-weight: 600;
-  font-size: clamp(1.3rem, 5vw, 2rem);
-  color: var(--band-text);
-  text-decoration: none;
-  border-bottom: 2px solid var(--band-chip-border);
-  word-break: break-word;
-}
-.band__email:hover {
-  color: var(--band-accent);
-  border-color: var(--band-accent);
-}
-.band a:focus-visible {
-  outline-color: var(--band-accent);
-}
-.chips {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: center;
-  gap: 10px;
-  margin: 32px 0 0;
-  padding: 0;
-  list-style: none;
-}
-.chips a {
-  display: inline-flex;
-  align-items: center;
-  min-height: 44px;
-  padding: 8px 18px;
-  border-radius: 999px;
-  background: var(--band-chip-bg);
-  border: 1px solid var(--band-chip-border);
-  color: var(--band-text);
-  font-size: 0.9rem;
-  font-weight: 600;
-  text-decoration: none;
-}
-.chips a:hover {
-  border-color: var(--band-accent);
-  color: var(--band-accent);
 }
 
 /* ---------- Document pages (privacy, deletion, support, 404) ---------- */
