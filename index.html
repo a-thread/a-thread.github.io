@@ -4,7 +4,7 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Purlieus LLC</title>
-    <meta name="description" content="Purlieus LLC is a software company in Maine making intentional software that helps people connect. Its first app is Tern." />
+    <meta name="description" content="Purlieus LLC is a software company based in Maine, focused on creating software that is intentional and drives people to connect. Its first app is Tern." />
     <meta name="theme-color" content="#f5f3ee" media="(prefers-color-scheme: light)" />
     <meta name="theme-color" content="#181a1c" media="(prefers-color-scheme: dark)" />
     <link rel="icon" type="image/png" sizes="64x64" href="/assets/img/favicon-64.png" />
@@ -37,111 +37,101 @@
       <section class="intro" aria-labelledby="intro-title">
         <div class="wrap">
           <p class="eyebrow">Purlieus LLC &middot; Maine</p>
-          <h1 id="intro-title">A neighborhood of software that feels like home.</h1>
-          <p class="intro__lede">
-            Purlieus is a software company based in Maine. We make intentional
-            software that helps people connect, with themselves and with each
-            other.
+          <h1 id="intro-title">Purlieus</h1>
+          <p class="intro__definition">
+            <span class="intro__pos">noun</span> a person's usual haunts.
           </p>
-          <aside class="definition" aria-label="Definition">
-            <p>
-              <span class="definition__word">purlieus</span>
-              <span class="definition__pos">noun</span>
-            </p>
-            <p>A person's usual haunts.</p>
-            <p class="definition__note">
-              That's what we want our products to be: a few familiar places where
-              you feel at home.
-            </p>
-          </aside>
+          <p class="intro__lede">
+            A software company based in Maine, focused on creating software that
+            is intentional and drives people to connect, both with themselves and
+            with each other.
+          </p>
+          <p class="intro__lede">
+            The products we build are meant to resemble a neighborhood: products
+            that work to make a person feel at home.
+          </p>
         </div>
       </section>
 
-      <section class="hero section--surface" id="tern" aria-labelledby="tern-title">
-        <div class="wrap hero__grid">
-          <div>
-            <div class="product">
-              <img class="product__icon" src="/assets/img/tern-icon.png" width="72" height="72" alt="" />
-              <p class="eyebrow">Our first app &middot; Tern: A Kinder Tracker</p>
+      <section class="section section--surface" id="tern" aria-labelledby="tern-title">
+        <div class="wrap">
+          <p class="eyebrow">Our first app</p>
+          <article class="app-card">
+            <div class="app-card__body">
+              <div class="app-card__head">
+                <img class="product__icon" src="/assets/img/tern-icon.png" width="72" height="72" alt="" />
+                <div>
+                  <h2 id="tern-title">Tern</h2>
+                  <p class="app-card__subtitle">A Kinder Tracker &middot; Progress answers to your pace</p>
+                </div>
+              </div>
+              <p>
+                Each day you show up, your Arctic tern flies a little further. Move
+                when you can, log what sustains you, and rest when you need to.
+              </p>
+              <ul class="stores" aria-label="Download Tern">
+                <!-- TODO(owner): when Tern is live on the App Store, replace this <li> with:
+                <li>
+                  <a class="store" href="https://apps.apple.com/app/idXXXXXXXXXX">
+                    <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="2" width="12" height="20" rx="2.5"/><path d="M11 18h2"/></svg>
+                    <span class="store__text"><span class="store__small">Download on the</span><span class="store__big">App Store</span></span>
+                  </a>
+                </li> -->
+                <li>
+                  <span class="store store--pending">
+                    <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="2" width="12" height="20" rx="2.5"/><path d="M11 18h2"/></svg>
+                    <span class="store__text"><span class="store__small">Coming soon to the</span><span class="store__big">App Store</span></span>
+                  </span>
+                </li>
+                <!-- TODO(owner): when Tern is live on Google Play, replace this <li> with:
+                <li>
+                  <a class="store" href="https://play.google.com/store/apps/details?id=XXXX">
+                    <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3.5v17l13-8.5z"/></svg>
+                    <span class="store__text"><span class="store__small">Get it on</span><span class="store__big">Google Play</span></span>
+                  </a>
+                </li> -->
+                <li>
+                  <span class="store store--pending">
+                    <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3.5v17l13-8.5z"/></svg>
+                    <span class="store__text"><span class="store__small">Coming soon to</span><span class="store__big">Google Play</span></span>
+                  </span>
+                </li>
+              </ul>
+
+              <h3>Your data is yours</h3>
+              <ul class="app-card__list">
+                <li>No ads, nothing sold.</li>
+                <li>No account required: stay anonymous and keep everything on your phone, free.</li>
+                <li>
+                  Tern Plus is the one paid part: an account that keeps your log on
+                  every phone you sign in to, on a secure server.
+                </li>
+                <li>
+                  Export everything and restore it on a new phone, or delete your
+                  data or your account any time, right from Settings.
+                </li>
+              </ul>
+              <ul class="link-row">
+                <li><a href="/tern/support/">Support</a></li>
+                <li><a href="/tern/privacy/">Privacy policy</a></li>
+                <li><a href="/tern/delete-account/">Delete your account</a></li>
+                <li><a href="/tern/delete-data/">Delete your data</a></li>
+              </ul>
+              <p class="note">
+                Tern is a tracking tool, not medical advice. Talk to a health
+                professional before changing your diet or exercise.
+              </p>
             </div>
-            <h2 id="tern-title" class="hero__title">Progress answers to your pace.</h2>
-            <p class="hero__lede">
-              Each day you show up, your Arctic tern flies a little further. Move
-              when you can, log what sustains you, and rest when you need to.
-            </p>
-            <ul class="stores" aria-label="Download Tern">
-              <!-- TODO(owner): when Tern is live on the App Store, replace this <li> with:
-              <li>
-                <a class="store" href="https://apps.apple.com/app/idXXXXXXXXXX">
-                  <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="2" width="12" height="20" rx="2.5"/><path d="M11 18h2"/></svg>
-                  <span class="store__text"><span class="store__small">Download on the</span><span class="store__big">App Store</span></span>
-                </a>
-              </li> -->
-              <li>
-                <span class="store store--pending">
-                  <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="2" width="12" height="20" rx="2.5"/><path d="M11 18h2"/></svg>
-                  <span class="store__text"><span class="store__small">Coming soon to the</span><span class="store__big">App Store</span></span>
-                </span>
-              </li>
-              <!-- TODO(owner): when Tern is live on Google Play, replace this <li> with:
-              <li>
-                <a class="store" href="https://play.google.com/store/apps/details?id=XXXX">
-                  <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3.5v17l13-8.5z"/></svg>
-                  <span class="store__text"><span class="store__small">Get it on</span><span class="store__big">Google Play</span></span>
-                </a>
-              </li> -->
-              <li>
-                <span class="store store--pending">
-                  <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3.5v17l13-8.5z"/></svg>
-                  <span class="store__text"><span class="store__small">Coming soon to</span><span class="store__big">Google Play</span></span>
-                </span>
-              </li>
-            </ul>
-          </div>
-          <div class="phones">
-            <figure class="phone phone--side phone--left">
-              <img src="/assets/img/tern-journey.jpg" width="540" height="1200" alt="" loading="lazy" />
-            </figure>
-            <figure class="phone phone--center">
+            <figure class="phone app-card__shot">
               <img
                 src="/assets/img/tern-home.jpg"
                 width="540"
                 height="1200"
+                loading="lazy"
                 alt="Tern's Today screen: steps toward the daily goal, a week of rings, and a short list of what's left to log."
               />
             </figure>
-            <figure class="phone phone--side phone--right">
-              <img src="/assets/img/tern-trends.jpg" width="540" height="1200" alt="" loading="lazy" />
-            </figure>
-          </div>
-        </div>
-      </section>
-
-      <section class="section" id="data" aria-labelledby="data-title">
-        <div class="wrap narrow">
-          <h2 id="data-title">Your data is yours</h2>
-          <ul>
-            <li>No ads, nothing sold.</li>
-            <li>No account required: stay anonymous and keep everything on your phone, free.</li>
-            <li>
-              Tern Plus is the one paid part: an account that keeps your log on
-              every phone you sign in to, on a secure server.
-            </li>
-            <li>
-              Export everything and restore it on a new phone, or delete your data
-              or your account any time, right from Settings.
-            </li>
-          </ul>
-          <ul class="link-row">
-            <li><a href="/tern/support/">Support</a></li>
-            <li><a href="/tern/privacy/">Privacy policy</a></li>
-            <li><a href="/tern/delete-account/">Delete your account</a></li>
-            <li><a href="/tern/delete-data/">Delete your data</a></li>
-          </ul>
-          <p class="note">
-            Tern is a tracking tool, not medical advice. Talk to a health
-            professional before changing your diet or exercise.
-          </p>
+          </article>
         </div>
       </section>
     </main>
