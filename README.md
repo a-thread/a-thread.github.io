@@ -40,7 +40,9 @@ sends nothing to a third party. The images were resized from Tern's
 `assets/icon.png` and `assets/store/*.png`; replace them when the store
 screenshots change.
 
-The header and footer are repeated in every page (there is no build step).
+Pages have one of two headers: the Purlieus header (home, 404) or Tern's
+header (every page under `/tern/`), where Purlieus is a small parent link.
+Headers and the footer are repeated in every page (there is no build step).
 When you change one, change it in all six HTML files.
 
 Pages link to each other and to `/styles.css` with root-relative paths

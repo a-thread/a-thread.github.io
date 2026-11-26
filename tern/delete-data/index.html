@@ -14,19 +14,22 @@
   </head>
   <body>
     <a class="skip-link" href="#main">Skip to content</a>
-    <header class="site-header">
+    <header class="site-header site-header--app">
       <div class="wrap site-header__inner">
-        <a class="brand" href="/" aria-label="Purlieus LLC, home">
-          <span class="brand__name">Purlieus</span><span class="brand__suffix">LLC</span>
-        </a>
-        <nav aria-label="Main">
+        <nav class="crumb" aria-label="Breadcrumb">
+          <a class="crumb__parent" href="/">Purlieus</a>
+          <span class="crumb__sep" aria-hidden="true">/</span>
+          <a class="crumb__app" href="/#tern">
+            <img class="crumb__icon" src="/assets/img/tern-icon.png" width="28" height="28" alt="" />
+            <span>Tern</span>
+          </a>
+        </nav>
+        <nav aria-label="Tern">
           <ul class="nav-links">
-            <li><a href="/#tern">Tern</a></li>
             <li><a href="/tern/support/">Support</a></li>
             <li><a href="/tern/privacy/">Privacy</a></li>
-            <li class="nav-links__cta">
-              <a class="btn btn-secondary btn-sm" href="mailto:admin@purlieus.dev">Contact</a>
-            </li>
+            <li class="nav-links__wide"><a href="/tern/delete-account/">Delete account</a></li>
+            <li class="nav-links__wide"><a href="/tern/delete-data/" aria-current="page">Delete data</a></li>
           </ul>
         </nav>
       </div>
