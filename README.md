@@ -17,8 +17,9 @@ repository root as-is.
 | `404.html`                      | any unknown path                       | Not-found page (both hosts serve it automatically)            |
 | `styles.css`                    |                                        | Shared styles, light and dark (`prefers-color-scheme`)        |
 | `assets/fonts/`                 |                                        | Fraunces and Manrope, self-hosted (SIL Open Font License)     |
-| `assets/img/`                   |                                        | Tern icon, favicon and three app screenshots                  |
-| `apple-touch-icon.png`          |                                        | Home-screen icon for iPhone                                   |
+| `assets/img/`                   |                                        | Purlieus mark and favicons; Tern icon, favicon, screenshots   |
+| `assets/brand/`                 |                                        | Purlieus logo PNGs (512, 1024, transparent) for store profiles |
+| `apple-touch-icon.png`          |                                        | Tern home-screen icon (Tern pages); Purlieus pages use `assets/img/purlieus-touch-icon.png` |
 | `CNAME`                         |                                        | Custom domain for GitHub Pages (ignored by Cloudflare Pages)  |
 
 ### Design
@@ -141,3 +142,13 @@ GitHub Pages has no server-side redirects, so this is done in the Tern repo
 with small pages that use `<meta http-equiv="refresh">` plus a
 `<link rel="canonical">` and a plain link to the new address. Then update the
 store listings and the app to link to `purlieus.dev` directly.
+
+## Logo
+
+The Purlieus mark is a tree inside an open doorway: `assets/img/purlieus-mark.svg`
+(full mark, with the rings) and `assets/img/purlieus-favicon.svg` (16-32px
+version without rings). Both use `#004b30` and switch to `#8fd9c4` in dark
+mode. The Purlieus header, home page and 404 use them; Tern's pages keep
+Tern's bird. `assets/brand/` has PNG exports for the App Store and Google
+Play developer profiles, rendered from the SVG; re-export them if the SVG
+changes.

@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="148 64 956 956" role="img" aria-labelledby="purlieus-mark-title">
+  <title id="purlieus-mark-title">Purlieus</title>
+  <!-- Purlieus mark: a tree in an open doorway. Rebuilt from the owner's
+       traced logo with true curves; the trunk ends level with the arch. -->
+  <style>
+    .s { fill: none; stroke: #004b30; stroke-linecap: round; stroke-linejoin: round; }
+    .f { fill: #004b30; }
+    @media (prefers-color-scheme: dark) {
+      .s { stroke: #8fd9c4; }
+      .f { fill: #8fd9c4; }
+    }
+  </style>
+  <defs>
+    <!-- The notch under the centre canopy, around the top ring -->
+    <mask id="purlieus-notch" maskUnits="userSpaceOnUse" x="148" y="64" width="956" height="956">
+      <rect x="148" y="64" width="956" height="956" fill="#fff" />
+      <circle cx="626" cy="440" r="50" fill="#000" />
+    </mask>
+  </defs>
+
+  <!-- Doorway, open at the bottom -->
+  <path class="s" stroke-width="35" d="M254 962V490a372 372 0 0 1 744 0v472" />
+
+  <!-- Trunk -->
+  <path class="s" stroke-width="40" d="M626 962V790" />
+  <path class="s" stroke-width="25" d="M626 800V560" />
+  <path class="s" stroke-width="17" d="M626 570V462" />
+
+  <!-- Branches to the side canopies -->
+  <path class="s" stroke-width="24" d="M626 815C615 760 585 735 540 717C470 690 430 660 428 600" />
+  <path class="s" stroke-width="24" d="M626 815C637 760 667 735 712 717C782 690 822 660 824 600" />
+
+  <!-- Branches under the centre canopy -->
+  <path class="s" stroke-width="22" d="M626 565C615 522 585 487 545 448" />
+  <path class="s" stroke-width="22" d="M626 565C637 522 667 487 707 448" />
+
+  <!-- Stems to the side rings -->
+  <path class="s" stroke-width="16" d="M626 748C598 722 553 697 549 655" />
+  <path class="s" stroke-width="16" d="M626 748C654 722 699 697 703 655" />
+
+  <!-- Canopies -->
+  <g class="f" mask="url(#purlieus-notch)">
+    <circle cx="626" cy="323" r="101" />
+    <circle cx="500" cy="378" r="73" />
+    <circle cx="752" cy="378" r="73" />
+    <rect x="500" y="378" width="252" height="73" />
+  </g>
+  <g class="f">
+    <circle cx="431" cy="528" r="73" />
+    <circle cx="352" cy="565" r="45" />
+    <circle cx="505" cy="563" r="47" />
+    <rect x="352" y="563" width="153" height="47" />
+
+    <circle cx="821" cy="528" r="73" />
+    <circle cx="900" cy="565" r="45" />
+    <circle cx="747" cy="563" r="47" />
+    <rect x="747" y="563" width="153" height="47" />
+  </g>
+
+  <!-- Rings -->
+  <circle class="s" stroke-width="13" cx="626" cy="438" r="18.5" />
+  <circle class="s" stroke-width="13" cx="549" cy="631" r="18" />
+  <circle class="s" stroke-width="13" cx="703" cy="631" r="18" />
+</svg>

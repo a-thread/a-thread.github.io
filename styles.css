@@ -251,7 +251,7 @@ img {
 
 .brand {
   display: inline-flex;
-  align-items: baseline;
+  align-items: center;
   gap: 6px;
   color: var(--text);
   text-decoration: none;
@@ -259,6 +259,12 @@ img {
 }
 .brand:hover {
   text-decoration: none;
+}
+.brand__mark {
+  width: 34px;
+  height: 34px;
+  margin-right: 4px;
+  flex: none;
 }
 .brand__name {
   font-family: var(--font-display);

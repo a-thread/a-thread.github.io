@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
+  <!-- Small-size Purlieus mark (16-32px): heavier arch, no rings,
+       three simple canopies. The full mark is purlieus-mark.svg. -->
+  <style>
+    .s { fill: none; stroke: #004b30; stroke-linecap: round; }
+    .f { fill: #004b30; }
+    @media (prefers-color-scheme: dark) {
+      .s { stroke: #8fd9c4; }
+      .f { fill: #8fd9c4; }
+    }
+  </style>
+  <path class="s" stroke-width="3.2" d="M4 30V14a12 12 0 0 1 24 0v16" />
+  <path class="s" stroke-width="2.6" d="M16 30V13M16 25c-1-3-4-4-6.5-5.5M16 25c1-3 4-4 6.5-5.5" />
+  <g class="f">
+    <circle cx="16" cy="9.6" r="4" />
+    <circle cx="12.4" cy="12" r="2.8" />
+    <circle cx="19.6" cy="12" r="2.8" />
+    <rect x="12.4" y="12" width="7.2" height="2.8" />
+    <circle cx="10" cy="17.6" r="2.9" />
+    <circle cx="22" cy="17.6" r="2.9" />
+  </g>
+</svg>
