@@ -104,6 +104,12 @@ before entering them; they rarely change, but they can.
 
 ## DNS and email the owner still has to set up
 
+Current setup: the site is served by GitHub Pages from `a-thread/purlieus`
+(branch `main`, root folder). DNS is at GoDaddy (`domaincontrol.com`), and
+`admin@purlieus.dev` is Microsoft 365 through GoDaddy, which already has its
+`MX`, SPF and DMARC records. Leave those alone when changing the website
+records.
+
 - **Website records**: the A/AAAA/CNAME records above (GitHub Pages) or the
   custom-domain records Cloudflare Pages asks for.
 - **Receiving mail for `admin@purlieus.dev`**: set up forwarding, for example
